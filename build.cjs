@@ -1,0 +1,1 @@
+const fs=require('node:fs'); fs.mkdirSync('dist',{recursive:true}); for(const f of ['index.html','style.css','app.js','data.js','vendor','logic.js']) if(fs.existsSync(f)) fs.cpSync(f,'dist/'+f,{recursive:true}); console.log('Static distribution created');
